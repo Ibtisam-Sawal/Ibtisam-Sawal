@@ -29,5 +29,5 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=500&color=3DE0E0&center=true&vCenter=true&width=435&lines=Keep+learning!+Keep+coding!+Keep+building!" alt="Keep learning! Keep coding! Keep building!">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=500&color=3DE0E0&center=true&vCenter=true&width=435&lines=Keep+coding!+Keep+building!" alt="Keep coding! Keep building!">
 </p>
