@@ -5,7 +5,8 @@ import html, os, textwrap
 # ======================= EDIT YOUR CONTENT HERE =======================
 ABOUT = [
     "Computer Science student at FAST University (NUCES), Faisalabad",
-    "Skilled in C++, Python and Web Development, with a strong grip on Object-Oriented Programming",
+    "ASPIRING DEVOPS ENGINNER",
+    "Skilled in C++, PYTHON , GIT/GITHUB, with a strong grip on Object-Oriented Programming and Data Structures",
     "Passionate about problem-solving and debugging",
     "Built console and GUI games in C++, and a Super Mario game in NASM 16-bit Assembly",
     "Built a website for my first client, the Al Abbas Pharmacy, to help grow his business",
