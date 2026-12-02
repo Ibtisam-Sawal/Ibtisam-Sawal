@@ -85,7 +85,7 @@ W = 800
 name = os.environ.get("DISPLAY_NAME", "Ibtisam")
 tag = " · ".join(n for n, _ in pcts[:2]) + " developer" if pcts else "Developer"
 bio = user.get("bio") or "Computer Science student & developer"
-since = user["created_at"][:4]
+since = "2025"
 year = datetime.now(timezone.utc).year
 out = []
 def panel(x, y, w, h): return f'<rect x="{x+1}" y="{y+1}" width="{w-2}" height="{h-2}" rx="14" fill="#0c0e13" stroke="url(#g)" stroke-width="2"/>'
