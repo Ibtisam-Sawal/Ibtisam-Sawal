@@ -72,7 +72,7 @@ except Exception as e:
 display = (user.get("name") or USER).strip()
 bio = " ".join((user.get("bio") or "").split()) or "Welcome to my GitHub portfolio"
 location = (user.get("location") or "").strip()
-joined = (user.get("created_at") or "")[:4]
+joined = "2025"
 stats = [(user.get("public_repos", 0), "REPOSITORIES"), (stars, "STARS"),
          (user.get("followers", 0), "FOLLOWERS"), (total_contrib if total_contrib is not None else "-", "CONTRIBUTIONS")]
 
